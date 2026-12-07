@@ -1,14 +1,13 @@
 # Hi, I'm Paweł Czechowicz  
-Data Analytics Engineer with a strong analytical mindset and experience in technical customer support.
-Skilled in SQL, Python, Pandas, Excel, and PostgreSQL.
-I develop practical data projects focused on data transformation, ETL processes, and real-world business challenges.
 
+Technical Customer Service Professionl | Data nalyst | Analytics Engineer 
 
+I am a Hungarian and English Customer Service Professional with experience in problem solving and process management.
 
-## 📂 Featured Project  
-Projects focused on SQL, Python, Pandas, and data engineering concepts. Each project is based on real-world business scenarios and covers the complete analytical workflow, from data extraction and transformation to reporting and actionable insights.
+Currently, I'm developing my data analytics and analytics engineering skills to combine problem-solving, process analysis and data-driven decision making.
 
-The portfolio demonstrates practical experience in working with relational databases, ETL processes, data cleaning, exploratory analysis, and business problem-solving using modern data tools.
+My goal is to build a career in Data Analytics, Analytics Engineering and Process Improvement.
+
 
 
 ## 🧰 Tools & Skills  
@@ -17,7 +16,7 @@ The portfolio demonstrates practical experience in working with relational datab
 **Python:** data processing, automation, and ETL workflows
 **Pandas:**  data cleaning, transformation, merging, and exploratory analysis
 **PostgreSql / mySql:** database design, querying, and working with relational datasets  
-**Excel:** data preparation, PivotTables, advanced formulas, and validation 
+**DuckDB:** SQL analytics, ELT workflows, and working directly with CSV and parquet files 
 **Git & GitHub:** version control and project documentation
 
 
